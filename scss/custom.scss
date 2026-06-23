@@ -1,0 +1,15 @@
+/* Custom overlay styles for login background */
+.bg-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 128, 0, 0.8);
+  z-index: 0;
+  pointer-events: none;
+}
+.login-content {
+  position: relative;
+  z-index: 1;
+}
